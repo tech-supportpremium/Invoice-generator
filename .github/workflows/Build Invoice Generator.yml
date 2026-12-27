@@ -118,7 +118,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           pip install --upgrade pip
-          pip install pyinstaller pywebview reportlab flask flask-cors
+          pip install pyinstaller "pywebview[qt]" reportlab flask flask-cors
       
       - name: Create config.json
         run: |

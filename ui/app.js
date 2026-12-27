@@ -14,8 +14,8 @@ document.addEventListener('DOMContentLoaded', function() {
     setDefaultDueDate();
     setupEventListeners();
     initThemeToggle();
-    console.log('✅ Invoice Generator ready!');
-    console.log('📍 API endpoint: /api/');
+    console.log('Invoice Generator ready!');
+    console.log('API endpoint: /api/');
 });
 
 // ---------- Tabs ----------
@@ -126,7 +126,7 @@ function setupEventListeners() {
     const folderBtn = document.getElementById('openFolderBtn');
     if (folderBtn) {
         folderBtn.addEventListener('click', function() {
-            showToast('📂 Open your invoices folder manually at: ./invoices/', 'info');
+            showToast('Open your invoices folder manually at: ./invoices/', 'info');
         });
     }
 
@@ -203,7 +203,7 @@ function getInvoiceData() {
         customer,
         items,
         due_date: dueDate,
-        invoice_name: invoiceName  // ✅ NEW
+        invoice_name: invoiceName  // NEW
     };
 }
 // ---------- API Helpers ----------
@@ -247,18 +247,18 @@ async function generateInvoice(sendEmail) {
 
             const total = data.items.reduce((sum, item) => sum + item.price, 0);
             const msg = document.getElementById('previewMessage');
-            if (msg) msg.textContent = `✅ Invoice generated successfully! Total: $${total.toFixed(2)}`;
+            if (msg) msg.textContent = `Invoice generated successfully! Total: $${total.toFixed(2)}`;
 
             if (sendEmail) {
                 await sendInvoiceEmail();
             } else {
-                showToast(`✅ Invoice generated! Total: $${total.toFixed(2)}`, 'success');
+                showToast(`Invoice generated! Total: $${total.toFixed(2)}`, 'success');
             }
         } else {
-            showToast('❌ Failed to generate invoice: ' + result.error, 'error');
+            showToast('Failed to generate invoice: ' + result.error, 'error');
         }
     } catch (error) {
-        showToast('❌ Error: ' + error.message, 'error');
+        showToast('Error: ' + error.message, 'error');
         console.error(error);
     }
 }
@@ -271,19 +271,19 @@ async function sendInvoiceEmail() {
     }
 
     try {
-        showToast('📧 Sending email...', 'info');
+        showToast('Sending email...', 'info');
         const result = await apiCall('send_email', {
             pdf_path: currentInvoicePath,
             invoice_data: currentInvoiceData
         });
 
         if (result.success) {
-            showToast('✅ Email sent successfully!', 'success');
+            showToast('Email sent successfully!', 'success');
         } else {
-            showToast('❌ Failed to send email: ' + result.error, 'error');
+            showToast('Failed to send email: ' + result.error, 'error');
         }
     } catch (error) {
-        showToast('❌ Error: ' + error.message, 'error');
+        showToast('Error: ' + error.message, 'error');
         console.error(error);
     }
 }
@@ -335,12 +335,12 @@ async function savePaymentSettings() {
 
         const result = await apiCall('save_config', config);
         if (result.success) {
-            showToast('✅ Payment settings saved!', 'success');
+            showToast('Payment settings saved!', 'success');
         } else {
-            showToast('❌ Failed to save: ' + result.error, 'error');
+            showToast('Failed to save: ' + result.error, 'error');
         }
     } catch (error) {
-        showToast('❌ Error: ' + error.message, 'error');
+        showToast('Error: ' + error.message, 'error');
         console.error(error);
     }
 }
@@ -365,12 +365,12 @@ async function saveBusinessSettings() {
 
         const result = await apiCall('save_config', config);
         if (result.success) {
-            showToast('✅ Business settings saved!', 'success');
+            showToast('Business settings saved!', 'success');
         } else {
-            showToast('❌ Failed to save: ' + result.error, 'error');
+            showToast('Failed to save: ' + result.error, 'error');
         }
     } catch (error) {
-        showToast('❌ Error: ' + error.message, 'error');
+        showToast('Error: ' + error.message, 'error');
         console.error(error);
     }
 }
@@ -382,7 +382,7 @@ async function loadInvoiceHistory() {
 
     list.innerHTML = `
         <div class="empty-state">
-            <span class="empty-icon">📭</span>
+            <span class="empty-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1 3h6l1-3h5"/></svg></span>
             <p>No invoices found</p>
             <small>Generate your first invoice to see it here</small>
         </div>
@@ -420,11 +420,11 @@ function initThemeToggle() {
     // Apply theme and set toggle state
     if (savedTheme === 'dark') {
         document.body.classList.add('dark-theme');
-        themeToggle.checked = true;  // ✅ TOGGLE MATCHES DARK
+        themeToggle.checked = true;  // TOGGLE MATCHES DARK
         console.log('Dark mode applied, toggle ON');
     } else {
         document.body.classList.remove('dark-theme');
-        themeToggle.checked = false;  // ✅ TOGGLE MATCHES LIGHT
+        themeToggle.checked = false;  // TOGGLE MATCHES LIGHT
         console.log('Light mode applied, toggle OFF');
     }
 

@@ -10,10 +10,10 @@ def main():
 
     # Check if file exists
     if not os.path.exists(ui_path):
-        print(f"❌ File not found at: {ui_path}")
+        print(f"File not found at: {ui_path}")
         return
 
-    print("✅ File found! Loading...")
+    print("File found! Loading...")
 
     # Read the HTML file and print first 100 chars to verify
     with open(ui_path, 'r', encoding='utf-8') as f:
@@ -27,7 +27,7 @@ def main():
         width=800,
         height=600
     )
-    webview.start(debug=True)  # 👈 This opens dev tools so you can see errors
+    webview.start(debug=True)  # This opens dev tools so you can see errors
 
 
 if __name__ == '__main__':

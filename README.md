@@ -1,12 +1,12 @@
-# 🧾 Invoice Generator v3.0
+# Invoice Generator v3.0
 
-# V3.0 IS LIVE🎉
+# V3.0 IS LIVE
 
 A clean, cross-platform desktop app for generating professional PDF invoices with custom branding, payment options, and email support.
 
 ---
 
-## ⚠️ Windows SmartScreen Warning
+## Windows SmartScreen Warning
 
 Windows may show a "Windows protected your PC" warning when you run the app.
 This is because the app is not signed with a paid certificate.
@@ -30,19 +30,19 @@ The app is safe — you can verify the code right here!
 ---
 
 
-## 🚀 Features
+## Features
 
-- **📄 Professional PDF Invoices** — Generate clean, branded invoices instantly
-- **✏️ Custom Invoice Names** — Name your invoices (e.g., "INV-001", "Project Alpha")
-- **📧 Email Support** — Send invoices directly from the app via SMTP (Gmail, Outlook, etc.)
-- **🏦 Payment Options** — Configure Bank Transfer and BPay details
-- **🌙 Light / Dark Theme** — Toggle between light and dark mode (saved across sessions)
-- **🏢 Business Settings** — Configure your company name, email, and phone
-- **📦 Cross-Platform** — Available for Windows, macOS, and Linux
+- **Professional PDF Invoices** — Generate clean, branded invoices instantly
+- **Custom Invoice Names** — Name your invoices (e.g., "INV-001", "Project Alpha")
+- **Email Support** — Send invoices directly from the app via SMTP (Gmail, Outlook, etc.)
+- **Payment Options** — Configure Bank Transfer and BPay details
+- **Light / Dark Theme** — Toggle between light and dark mode (saved across sessions)
+- **Business Settings** — Configure your company name, email, and phone
+- **Cross-Platform** — Available for Windows, macOS, and Linux
 
 ---
 
-## 📥 Installation
+## Installation
 
 
 
@@ -58,7 +58,7 @@ The app is safe — you can verify the code right here!
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### First Run
 1. Open the app
@@ -66,7 +66,7 @@ The app is safe — you can verify the code right here!
 3. Enter your business details and email settings
 4. Go to the **Payment** tab
 5. Enter your bank and BPay details
-6. Start creating invoices! 🎉
+6. Start creating invoices!
 
 ### Email Setup (SMTP)
 - **Gmail:** Enable "App Passwords" in your Google Account settings
@@ -75,7 +75,7 @@ The app is safe — you can verify the code right here!
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 - **Frontend:** HTML, CSS, JavaScript (pywebview)
 - **Backend:** Python, Flask
@@ -86,26 +86,26 @@ The app is safe — you can verify the code right here!
 ---
 
 
-## 🙏 Credits
+## Credits
 
-- Built with ❤️ by tech-supportpremium
-- Thanks to DeepSeek for the assist in UI! 🤖
+- Built with love by tech-supportpremium
+- Thanks to DeepSeek for the assist in UI!
 
 ---
 
-## 📄 License
+## License
 
 Do what you want with it, I dont really care
 
 ---
 
-## ⭐ Support
+## Support
 
-If you find this useful, consider giving it a ⭐ on GitHub!
+If you find this useful, consider giving it a star on GitHub!
 
 ---
 
-**Happy invoicing!** 📄✨
+**Happy invoicing!**
 
 
 

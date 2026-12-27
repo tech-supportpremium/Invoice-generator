@@ -17,7 +17,7 @@ class PDFGenerator:
         self.company_email = config['company']['email']
         self.company_phone = config['company']['phone']
 
-    # ✅ ADDED invoice_name parameter
+    # ADDED invoice_name parameter
     def create_invoice(self, customer_details, payment_details, due_date, items, invoice_name=''):
         """Generate professional invoice with payment options"""
         if not os.path.exists('invoices'):
@@ -25,7 +25,7 @@ class PDFGenerator:
 
         timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
 
-        # ✅ USE CUSTOM INVOICE NAME OR FALLBACK
+        # USE CUSTOM INVOICE NAME OR FALLBACK
         if invoice_name.strip():
             invoice_number = invoice_name
         else:
@@ -74,7 +74,7 @@ class PDFGenerator:
         c.setFont("Helvetica-Bold", 12)
         c.drawString(350, height - 170, "INVOICE DETAILS")
         c.setFont("Helvetica", 10)
-        # ✅ USE CUSTOM INVOICE NUMBER
+        # USE CUSTOM INVOICE NUMBER
         c.drawString(350, height - 190, f"Invoice #: {invoice_number}")
         c.drawString(350, height - 205, f"Date: {datetime.now().strftime('%Y-%m-%d')}")
         c.drawString(350, height - 220, f"Due: {due_date.strftime('%Y-%m-%d')}")

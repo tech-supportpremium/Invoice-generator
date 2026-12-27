@@ -81,16 +81,16 @@ class InvoiceAPI:
 
             due_date = datetime.strptime(data['due_date'], '%Y-%m-%d')
 
-            # ✅ UPDATED: Pass invoice_name to pdf_gen
+            # UPDATED: Pass invoice_name to pdf_gen
             pdf_path = pdf_gen.create_invoice(
                 customer_details=data['customer'],
                 payment_details=config['payment'],
                 due_date=due_date,
                 items=data['items'],
-                invoice_name=data.get('invoice_name', '')  # ✅ NEW
+                invoice_name=data.get('invoice_name', '')  # NEW
             )
 
-            # ✅ UPDATED: Use custom name in response too
+            # UPDATED: Use custom name in response too
             invoice_number = data.get('invoice_name', f"INV-{datetime.now().strftime('%Y%m%d_%H%M%S')}")
 
             return {
